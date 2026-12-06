@@ -2,7 +2,9 @@
 
 **Agentic AI Engineer**
 
-I build with AI agents, and I build the tools that run them. Ten years of enterprise software, adopting AI early at every company — starting with my last year at Siemens, through Waters, to Medius, where most of my recent production work was designed, directed, and reviewed agent-first. I own every line the agents ship. Fast generalist: I get up to speed on any technology in about a week, once I learn the idioms.
+Senior software engineer (.NET · TypeScript)
+
+I build with AI agents, and I build the tools that run them. Ten years of range, on purpose: payments, platforms, industrial systems — adopting AI early at every company, from my last year at Siemens through Waters to Medius, where most of my recent production work was designed, directed, and reviewed agent-first. I own every line the agents ship. I pick up any stack in weeks because the idioms are the easy part — the engineering judgment is what transfers.
 
 **Core strengths:** agentic engineering workflows · AI-assisted delivery · enterprise .NET/TypeScript platforms · developer experience · production reliability · technical leadership
 
