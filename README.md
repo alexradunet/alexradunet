@@ -1,24 +1,23 @@
 # Alex Radu
 
-Senior Software Engineer building enterprise platforms, local-first AI tools, and creative software.
+**Agentic AI Engineer** — I build with AI agents, and I build the tools that run them.
 
-Ten years across enterprise payments, scientific instrumentation, industrial IoT, .NET modernization, and full-stack delivery. Recently focused on payment architecture, legacy migration, developer experience, and AI-assisted engineering workflows.
+Ten years of enterprise software, adopting AI early at every company. Recently: developer experience and production reliability for a large .NET monorepo, multi-provider payment architecture, and agentic engineering workflows — most of my recent work is designed, directed, and reviewed agent-first.
 
-Currently working on **[balaur 🐉](https://github.com/alexradunet/balaur)** — a local-first personal AI Assisted, Design for Human Life usage and not coding
+Open to senior engineering and agentic AI roles, employment or B2B contracting, remote from Brașov, Romania.
 
 ## Focus
 
-- Local-first AI tools and agent-native developer environments
-- Private, secure systems aligned with EU values
-- Pi-native appliances and AI-augmented engineering workflows
-- TypeScript agent tooling, .NET platforms, mobile apps (Flutter), and self-hosted services
-- Creative software at the edge of tech and human practice
+- Enterprise .NET and TypeScript platforms: migrations, performance, production reliability
+- Developer experience: CLIs, build pipelines, test stability
+- AI-assisted engineering: agents that build and review code (Copilot, Claude Code), agent skills and workflows
+- Local-first personal AI, self-hosted infrastructure (NixOS), private-by-design systems
+- Mobile and creative software (Flutter, projection mapping)
 - Simple, maintainable code that survives the next team handover
 
-## Featured work
+## Open source
 
-- **[balaur 🐉](https://github.com/alexradunet/balaur)** — *The studio for your life.* A local-first personal AI environment with Markdown memory, local models, tools, and terminal UI. *(balaur.org)*
-- **[nixos-ovh-provisioner](https://github.com/alexradunet/nixos-ovh-provisioner)** — infrastructure automation for provisioning NixOS systems on OVH.
+I keep up to speed with new technologies by building with them. Most of my projects are conclusions from that learning, adapted to what I need and want — agentic workflows, local-first AI, self-hosted NixOS infrastructure, Flutter apps, design systems. Browse everything at [my repositories](https://github.com/alexradunet?tab=repositories).
 
 ## Career assets
 

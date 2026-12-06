@@ -1,28 +1,24 @@
 # Alex Radu — Recruiter Summary
 
-Senior Software Engineer with 10+ years of experience across enterprise payments, scientific instrumentation, and industrial IoT. Strong in TypeScript, C#, .NET, React, and distributed system integrations. Recently built multi-provider payment architecture with Adyen/Swan, led AngularJS-to-React migration, and introduced AI-assisted developer workflows. Based in Brașov, Romania and available for international remote work.
-
-## Short version
-
-Senior Software Engineer focused on TypeScript/.NET platforms, payment systems, legacy modernization, developer experience, and local-first AI tooling. 10+ years across fintech, scientific instrumentation, and industrial IoT.
+**Agentic AI Engineer** — I build with AI agents, and I build the tools that run them. 10+ years of enterprise software: payments, enterprise platforms, industrial systems. Most of my recent production work was designed, directed, and reviewed agent-first. Fast generalist: up to speed on any technology in about a week, once I learn the idioms. Based in Brașov, Romania · open to remote work, employment or B2B contracting.
 
 ## Core strengths
 
+- Agentic engineering workflows and AI-assisted delivery
+- Enterprise .NET and TypeScript platforms
+- Developer experience: CLIs, build pipelines, test stability
+- Production performance and reliability
 - Payment systems and provider integrations
-- TypeScript, C#, .NET, React
-- Legacy modernization and migration strategy
-- Developer experience and AI-assisted workflows
-- Enterprise integrations and production reliability
-- Technical leadership, mentoring, and documentation
+- Technical leadership, mentoring, documentation
 
 ## Selected proof points
 
-- Built multi-provider payment architecture supporting Adyen and Swan.
-- Led AngularJS-to-React migration with no disruption to feature delivery.
-- Improved data migration performance by 25% at Waters.
-- Migrated 5M+ records from legacy mainframe systems at Siemens.
-- Built industrial monitoring systems with 99.99% uptime.
-- Led a team of 4 and reduced hardware-testing dependency by 70% through simulators.
+- Built the local-development CLI for a large .NET monorepo, designed with AI agents as first-class users.
+- Cut .NET 10 build warnings from 2,220 to 784 and enforced a zero-warning CI gate.
+- Removed N+1 query patterns and fixed ~1.24 GB memory growth in production background jobs.
+- Architected a multi-provider payment layer over Adyen and Swan; led the AngularJS-to-React migration with zero disruption to delivery.
+- Part of an expansion that tripled payment processing volumes.
+- Led a team of 4 at Siemens; reduced hardware-testing dependency by 70% through simulators.
 
 ## Links
 
