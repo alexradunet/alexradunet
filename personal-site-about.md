@@ -2,28 +2,22 @@
 
 ## About
 
-I’m Alex Radu, a Senior Software Engineer based in Brașov, Romania.
+I'm Alex Radu, an Agentic AI Engineer based in Brașov, Romania.
 
-For the last decade I’ve built enterprise software across payments, scientific instrumentation, industrial IoT, and developer tooling. My strongest work sits at the intersection of pragmatic architecture, system integration, and product-minded engineering: payment provider abstractions, legacy migrations, performance improvements, and tools that make teams faster.
+I build with AI agents, and I build the tools that run them. Ten years of enterprise software, adopting AI early at every company. Most of my recent production work — developer tooling, test stability, performance, observability — was designed, directed, and reviewed agent-first. I own every line the agents ship.
 
-Recently I’ve been exploring local-first AI, personal computing, and creative software. I’m building Nazar, a sovereign personal AI environment, and forge.dance, a gamified street dance learning app.
+Fast generalist: I get up to speed on any technology in about a week, once I learn the idioms. In my own time I keep up to speed with new technologies by building with them — most of my projects are conclusions from that learning, adapted to what I need and want.
 
-I’m available for international remote work, especially roles involving TypeScript, C#, .NET, platform architecture, developer experience, AI-assisted workflows, or local-first systems.
+Available for international remote work: senior engineering and agentic AI roles, employment or B2B contracting.
 
 ## One-line bio
 
-Senior Software Engineer building enterprise platforms, local-first AI tools, and creative software.
+Agentic AI Engineer — I build with AI agents, and I build the tools that run them.
 
 ## Short bio
 
-Senior Software Engineer with 10+ years across payments, scientific instrumentation, and industrial IoT. I work mainly with TypeScript, C#, .NET, and React, and I’m currently focused on developer experience, AI-assisted workflows, local-first systems, and creative software.
+Agentic AI Engineer with 10+ years of enterprise software. Builds with AI agents and builds the tools that run them: agentic workflows, developer experience, production reliability, and enterprise .NET/TypeScript platforms. Fast generalist, remote from Brașov, Romania.
 
-## Project positioning
+## Projects
 
-### Nazar
-
-Nazar is a local-first personal AI environment: a private, sovereign agent layer for memory, tools, workflows, and the user’s own machine. It explores what personal computing looks like when an AI agent is a first-class part of the operating environment rather than a cloud chatbot.
-
-### forge.dance
-
-forge.dance is a gamified street dance learning app where mastered moves become collectible cards that generate personalized daily workouts. It combines movement practice, progression systems, and mobile-first product design.
+I keep up to speed with new technologies by building with them. Most of my projects are conclusions from that learning, adapted to what I need and want — agentic workflows, local-first AI, self-hosted NixOS infrastructure, Flutter apps, design systems. Everything lives at github.com/alexradunet.
