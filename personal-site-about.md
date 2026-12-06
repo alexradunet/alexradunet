@@ -4,9 +4,9 @@
 
 I'm Alex Radu, an Agentic AI Engineer based in Brașov, Romania.
 
-I build with AI agents, and I build the tools that run them. Ten years of range: payments, platforms, industrial systems. Most of my recent production work — developer tooling, test stability, performance, observability — was designed, directed, and reviewed agent-first.
+I build with AI agents, and I build the tools that run them. Ten years of range: payments, platforms, industrial systems. Most of my recent production work — developer tooling, test stability, performance, observability — was designed and directed agent-first.
 
-I pick up any stack in weeks: the idioms are the easy part, the engineering judgment is what transfers. In my own time I keep up to speed with new technologies by building with them — most of my projects are conclusions from that learning, adapted to what I need and want.
+In my own time I keep up to speed with new technologies by building with them — most of my projects are conclusions from that learning, adapted to what I need and want.
 
 Available for international remote work: senior engineering and agentic AI roles, employment or B2B contracting.
 

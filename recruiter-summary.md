@@ -1,6 +1,6 @@
 # Alex Radu — Recruiter Summary
 
-**Agentic AI Engineer** — I build with AI agents, and I build the tools that run them. 10+ years of range, on purpose: payments, enterprise platforms, industrial systems. Most of my recent production work was designed, directed, and reviewed agent-first. I pick up any stack in weeks — the idioms are the easy part, the engineering judgment is what transfers. Based in Brașov, Romania · open to remote work, employment or B2B contracting.
+**Agentic AI Engineer** — I build with AI agents, and I build the tools that run them. 10+ years of range, on purpose: payments, enterprise platforms, industrial systems. Most of my recent production work was designed and directed agent-first. I pick up any stack in weeks — the idioms are the easy part, the engineering judgment is what transfers. Based in Brașov, Romania · open to remote work, employment or B2B contracting.
 
 ## Core strengths
 

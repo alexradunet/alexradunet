@@ -4,7 +4,7 @@
 
 Senior software engineer (.NET · TypeScript)
 
-I build with AI agents, and I build the tools that run them. Ten years of range: payments, platforms, industrial systems. Most of my recent production work was designed, directed, and reviewed agent-first. I pick up any stack in weeks: the idioms are the easy part, the engineering judgment is what transfers.
+I build with AI agents, and I build the tools that run them. Ten years of range: payments, platforms, industrial systems. Most of my recent production work was designed and directed agent-first.
 
 **Core strengths:** agentic engineering workflows · AI-assisted delivery · enterprise .NET/TypeScript platforms · developer experience · production reliability · technical leadership
 
@@ -20,7 +20,7 @@ I build with AI agents, and I build the tools that run them. Ten years of range:
 ### Senior Software Engineer · Medius — Developer Experience & Platform Stability
 **Apr 2026 — Dec 2026** · Remote
 
-Developer tooling, build quality, test stability, performance, and observability for the core invoice-processing platform: a large .NET monorepo with a legacy web front end. Delivered agent-first, with adversarial review before every pull request.
+Developer tooling, build quality, test stability, performance, and observability for a large .NET monorepo. Delivered agent-first, with manual review of every pull request.
 
 - Built the monorepo's local-development CLI, designed with AI agents as first-class users: guided onboarding with automatic fixes, one database per Git worktree, and a JSON mode that agents drive end to end.
 - Reduced .NET 10 build warnings from 2,220 to 784 and added a zero-warning CI gate.

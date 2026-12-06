@@ -2,7 +2,7 @@
 
 **Agentic AI Engineer** — I build with AI agents, and I build the tools that run them.
 
-Ten years of enterprise software, adopting AI early at every company. Recently: developer experience and production reliability for a large .NET monorepo, multi-provider payment architecture, and agentic engineering workflows — most of my recent work is designed, directed, and reviewed agent-first.
+Ten years of enterprise software, adopting AI early at every company. Recently: developer experience and production reliability for a large .NET monorepo, multi-provider payment architecture, and agentic engineering workflows — most of my recent work is designed and directed agent-first.
 
 Open to senior engineering and agentic AI roles, employment or B2B contracting, remote from Brașov, Romania.
 
