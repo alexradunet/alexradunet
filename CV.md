@@ -22,24 +22,24 @@ I build with AI agents, and I build the tools that run them. Ten years of range:
 
 Developer tooling, build quality, test stability, performance, and observability for the core invoice-processing platform: a large .NET monorepo with a legacy web front end. Delivered agent-first, with adversarial review before every pull request.
 
-- Built the standard local-development CLI for the monorepo, designed with AI agents as first-class users: guided onboarding with automatic fixes, one database per Git worktree for parallel work, and a JSON mode that agents drive end to end — plus the agent skills and repo guidance to go with it.
-- Cut .NET 10 build warnings from 2,220 to 784 (604 of them NuGet vulnerability warnings) and enforced a zero-warning CI gate.
-- Led the initiative against flaky Selenium UI tests: deterministic waits, retries with backoff and jitter, and a flakiness benchmark to measure the results.
-- Hardened production: removed N+1 queries in NHibernate and EF Core with SQL-count tests in CI, fixed ~1.24 GB memory growth in background jobs, added Application Insights alerts and Grafana dashboards, and shipped the hotfix for a release-blocking login incident.
-- Built an AI pull-request review that flags risky queries against the largest production tables.
+- Built the monorepo's local-development CLI, designed with AI agents as first-class users: guided onboarding with automatic fixes, one database per Git worktree, and a JSON mode that agents drive end to end.
+- Reduced .NET 10 build warnings from 2,220 to 784 and added a zero-warning CI gate.
+- Made the flaky Selenium UI tests reliable: deterministic waits, retries with backoff and jitter, and a flakiness benchmark.
+- Production reliability: removed N+1 queries in NHibernate and EF Core with SQL-count tests in CI, fixed a memory leak in background jobs, added Application Insights alerts and Grafana dashboards, and shipped a hotfix for a release-blocking login incident.
+- Built an AI pull-request review that flags risky queries against large production tables.
 
 *Stack: C#/.NET 10, TypeScript, PowerShell, Selenium, Azure, Application Insights, Grafana, AI agents (Copilot, Claude Code)*
 
 ### Senior Software Engineer · Medius (Expensya) — Payments / CFO Team
 **Sep 2023 — Apr 2026** · Remote
 
-Core payment features for a CFO spend platform during a strategic expansion that tripled processing volumes.
+Core payment features for a CFO spend platform during an expansion that tripled processing volumes.
 
-- Architected a provider-agnostic payment layer over Adyen and Swan: adding a provider takes days rather than weeks.
-- Built the Adyen integration end to end: card issuing, webhooks, multi-currency support, MT940 export automation.
-- Led the AngularJS → React migration of the card platform: feature-flagged rollout, 80%+ test coverage, zero disruption to delivery — and used it to onboard the team to React.
-- Scrum Master for 9 months alongside full development; mentored three junior engineers.
-- Authored the specs and spike documents that became team reference standards.
+- Built a payment layer over Adyen and Swan that keeps providers swappable: adding one takes days rather than weeks.
+- Built the Adyen integration: card issuing, webhooks, multi-currency support, MT940 export.
+- Migrated the card platform from AngularJS to React with a feature-flagged rollout.
+- Scrum Master for 9 months alongside development; mentored three junior engineers.
+- Wrote the team's specs and spike documents.
 
 *Stack: C#/.NET, TypeScript/React, Flutter, Playwright, Adyen, Swan*
 
@@ -48,18 +48,18 @@ Core payment features for a CFO spend platform during a strategic expansion that
 
 Enterprise data management tools for scientific instruments.
 
-- Made a data migration tool 25% faster through architectural refactoring.
-- Led the .NET Core 3.1 → .NET 6 LTS modernization across multiple projects.
-- Localized Identity Server pages for 15+ languages; established the team's REST API standards and BDD test suites.
+- Sped up a data migration tool through architectural refactoring.
+- Modernized multiple projects from .NET Core 3.1 to .NET 6 LTS.
+- Localized Identity Server pages for 15+ languages; set up the team's REST API standards and BDD test suites.
 
 *Stack: C#/.NET 6, SQL Server, WiX, XUnit, SpecFlow*
 
 ### Software Engineer → Technical Lead · Siemens
 **Apr 2018 — Feb 2022** · Brașov, Romania
 
-Industrial IoT, logistics, and security software; progressed from individual contributor to Technical Lead.
+Industrial IoT, logistics, and security software.
 
-- Led a team of 4 building .NET hardware-device simulators — cut hardware-testing dependency by 70%.
+- Led a team of 4 building .NET hardware-device simulators, reducing hardware-testing dependency.
 - Built an Android logistics app (Xamarin.Forms, MapBox) and an OPC UA client for real-time fuel monitoring.
 - Built enterprise data migration tooling (Java/Spring Boot) and a full-stack security-scanning prototype (Angular, NestJS).
 - Mentored interns in C#/.NET and Blazor; brought early AI tooling into the team's workflow in my last year.
