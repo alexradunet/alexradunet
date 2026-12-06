@@ -29,7 +29,7 @@ Developer tooling, build quality, test stability, performance, and observability
 *Stack: C#/.NET 10, TypeScript, PowerShell, Selenium, Azure, Application Insights, Grafana, AI agents (Copilot, Claude Code)*
 
 ### Senior Software Engineer · Medius (Expensya) — Payments / CFO Team
-**Aug 2023 — Apr 2026** · Remote
+**Sep 2023 — Apr 2026** · Remote
 
 Core payment features for a CFO spend platform during a strategic expansion that tripled processing volumes.
 
