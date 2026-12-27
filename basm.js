@@ -1,4 +1,4 @@
-/* Basm 0.0.1 · the drawings: the dragon, and other things in the same carved style.
+/* Basm 0.1.0 · the drawings: the dragon, and other things in the same carved style.
 
    In a page:   <basm-figure heads="1" specs></basm-figure>     <basm-art name="castle"></basm-art>
    Anywhere:    Basm.dragon({ heads: 3, specs: true })  and  Basm.art('castle')  return an SVG string
@@ -86,6 +86,14 @@
     const things = {
       // The balaur of the tales: three heads, sized like the other drawings. The strip under the ground hides the ends of the necks.
       balaur: () => '<g transform="translate(16.5 27.5) scale(.89)">'+[[62,8,.55],[2,94,.36],[164,94,.36]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})">${dragon(false,true)}</g>`).join('')+`<rect y="250" width="300" height="30" fill="${cut}"/>`+S('M10 250H292',c,7.9)+'</g>',
+
+      // A book of tales, open, with what is in it standing up from the pages.
+      book: () => C(150,84,54,b,6)+G([[108,24,64,22,6,b],[192,24,116,22,6,b],[78,54,28,22,6,b],[222,54,152,22,6,b]])+
+        fir(64,154,.95)+fir(236,154,.95)+P('M98 116H134V190H98Z',pale)+P('M166 126H202V190H166Z',pale)+P('M92 118L116 82L140 118Z',c)+P('M160 128L184 94L208 128Z',c)+P('M128 92H172V194H128Z',c)+P('M118 94L150 40L182 94Z',red)+S('M150 40V20',pale,5)+F('M152 18L176 26L152 34Z',red)+
+        F('M140 172V152A10 10 0 0 1 160 152V172Z',k)+G([[116,136,0,16,5],[184,146,0,16,5],[150,112,0,24,5],[150,126,0,24,5],[142,72,-58,26,5],[156,80,-58,24,5]])+
+        P('M16 180C64 164 122 168 150 188C178 168 236 164 284 180V256C236 242 178 246 150 264C122 246 64 242 16 256Z',red)+
+        P('M28 166C70 152 124 156 150 178V250C124 230 70 228 28 240Z',pale)+P('M272 166C230 152 176 156 150 178V250C176 230 230 228 272 240Z',pale)+
+        F('M42 176L62 172V192L42 196Z',red)+G([[98,176,4,56,4.5],[100,190,6,56,4.5],[86,205,-1,86,4.5],[88,219,2,86,4.5],[214,175,-4,80,4.5],[214,189,-4,80,4.5],[212,204,-3,82,4.5],[196,220,-6,48,4.5]].map(m=>[...m,k])),
 
       sneaker: () => P('M46 112L108 92C120 132 150 154 192 164C238 174 262 186 262 216H44C40 178 42 146 46 112Z',b)+P('M46 112L76 102C80 140 80 180 76 216H44C40 178 42 146 46 112Z',c,5)+P('M212 169C246 178 262 190 262 216H196C196 196 200 180 212 169Z',c,5)+
         P('M36 214H268C272 238 260 252 240 252H58C40 252 32 236 36 214Z',pale)+S('M46 233H258',cut,4)+G([...Array(11)].map((_,i)=>[62+i*18,243,90,13,4]))+S('M112 122L132 108M126 140L146 124M144 153L162 138M164 162L180 148',pale,7)+
