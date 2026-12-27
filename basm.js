@@ -1,4 +1,4 @@
-/* Basm 0.1.0 · the drawings: the dragon, and other things in the same carved style.
+/* Basm 0.2.0 · the drawings: the dragon, and other things in the same carved style.
 
    In a page:   <basm-figure heads="1" specs></basm-figure>     <basm-art name="castle"></basm-art>
    Anywhere:    Basm.dragon({ heads: 3, specs: true })  and  Basm.art('castle')  return an SVG string
@@ -84,8 +84,8 @@
 
     // Each drawing is 300 wide and 280 high.
     const things = {
-      // The balaur of the tales: three heads, sized like the other drawings. The strip under the ground hides the ends of the necks.
-      balaur: () => '<g transform="translate(16.5 27.5) scale(.89)">'+[[62,8,.55],[2,94,.36],[164,94,.36]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})">${dragon(false,true)}</g>`).join('')+`<rect y="250" width="300" height="30" fill="${cut}"/>`+S('M10 250H292',c,7.9)+'</g>',
+      // The dragon of the tales: three heads, sized like the other drawings. The strip under the ground hides the ends of the necks.
+      dragon: () => '<g transform="translate(16.5 27.5) scale(.89)">'+[[62,8,.55],[2,94,.36],[164,94,.36]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})">${dragon(false,true)}</g>`).join('')+`<rect y="250" width="300" height="30" fill="${cut}"/>`+S('M10 250H292',c,7.9)+'</g>',
 
       // A book of tales, open, with what is in it standing up from the pages.
       book: () => C(150,84,54,b,6)+G([[108,24,64,22,6,b],[192,24,116,22,6,b],[78,54,28,22,6,b],[222,54,152,22,6,b]])+
@@ -138,7 +138,7 @@
       'A smiling dragon with ' + (n === 1 ? 'one head' : n + ' heads') + (o.sprout ? ', and another one growing' : '')), inner);
   }
   // How far each drawing moves down so that all of them stand on the same line, 265 from the top. The sun floats.
-  const STAND = { sneaker: 13.5, keyboard: 21.5, laptop: 14.5, mountains: 2, dancer: -5, balaur: 12 };
+  const STAND = { sneaker: 13.5, keyboard: 21.5, laptop: 14.5, mountains: 2, dancer: -5, dragon: 12 };
   function art(name, o = {}) {
     const things = pen(o.colors).things;
     if (!things[name]) throw new Error('Basm has no drawing called "' + name + '". It has: ' + Object.keys(things).join(', '));
