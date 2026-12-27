@@ -1,0 +1,45 @@
+/* Only what this site needs on top of basm.css (copied from the Basm design system, do not edit it here). */
+body { background: var(--ground); }
+ul { margin: 0; padding-left: 1.1em; }
+.tile li + li { margin-top: var(--space-2); }
+.tile li::marker { color: var(--basm-crest); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+
+/* A line through the years: across on a wide screen, down on a narrow one. */
+.timeline { list-style: none; max-width: none; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+.tile .timeline li { position: relative; margin: 0; padding: 44px var(--space-3) 0 0; }
+.timeline li::before { content: ""; position: absolute; top: 10px; left: 0; right: 0; height: 4px; background: var(--basm-crest); }
+.timeline li::after { content: ""; position: absolute; top: 0; left: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--basm-body); }
+.timeline strong { font-size: var(--title-s); line-height: 1.1; }
+.timeline h3 { margin-top: var(--space-2); font-size: var(--text-l); }
+.timeline p { margin-top: var(--space-2); font-size: var(--text-s); }
+@media (max-width: 1300px) {
+  .timeline { display: block; }
+  .tile .timeline li { padding: 0 0 var(--space-5) 48px; }
+  .tile .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before { top: 4px; bottom: -4px; left: 10px; right: auto; width: 4px; height: auto; }
+  .timeline li::after { top: 4px; }
+}
+
+/* A job in the CV: dates and company on the left, the logo on the right, in its own colours on a plate of one size. */
+.company { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); }
+.company h3 { margin-top: var(--space-2); }
+.logo { flex: none; width: 168px; height: 64px; padding: 14px 16px; object-fit: contain; background: var(--paper); }
+.logo--white { background: var(--ink); }   /* for a logo that is only available in white */
+@media (max-width: 640px) { .company { flex-direction: column-reverse; } }   /* the logo above the dates */
+
+/* The portrait, as large as fits. */
+.tile--portrait { position: relative; min-height: 320px; padding: 0; }
+.tile--portrait img { position: absolute; inset: 28px; width: calc(100% - 56px); height: calc(100% - 56px); object-fit: contain; }
+@media (max-width: 1000px) { .tile--portrait { grid-column: span 12; } }   /* no gap beside the tiles that follow */
+
+/* Tiles with a drawing share four rows (label, name, text, drawing), so each part lines up across the tiles. */
+.tile--art { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+.tile--art h3 { font-size: var(--text-l); }   /* small enough for basm-design-system */
+
+@media print {
+  :root { color-scheme: light; }
+  .bento { display: block; padding: 0; }
+  .tile { min-height: 0; padding: 12px 0; break-inside: avoid; }
+  .tile--figure, .tile--portrait, basm-art { display: none; }
+}
