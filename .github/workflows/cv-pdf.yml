@@ -1,0 +1,67 @@
+# Build Alex-Radu-CV.pdf from CV.md, check it, and keep it as a workflow artifact.
+# Nothing is committed back and nothing is published.
+name: CV PDF
+
+on:
+  push:
+    branches: [main]
+    paths: &cv-inputs
+      - CV.md
+      - build-cv.sh
+      - check-cv.sh
+      - cv/**
+      - fonts/**
+      - portrait.svg
+      - .github/workflows/cv-pdf.yml
+  pull_request:
+    paths: *cv-inputs
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cv-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
+
+      - name: Build the PDF
+        run: ./build-cv.sh
+
+      - name: Check the PDF
+        id: check
+        run: ./check-cv.sh
+
+      - name: Upload the PDF
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: alex-radu-cv-${{ github.sha }}
+          path: Alex-Radu-CV.pdf
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Summary
+        env:
+          PAGES: ${{ steps.check.outputs.pages }}
+          BYTES: ${{ steps.check.outputs.bytes }}
+          ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url }}
+        run: |
+          {
+            echo "### CV PDF"
+            echo
+            echo "- Commit: \`$GITHUB_SHA\`"
+            echo "- Size: $BYTES bytes"
+            echo "- Pages: $PAGES"
+            echo "- Download: [alex-radu-cv-$GITHUB_SHA]($ARTIFACT_URL) (kept for 30 days)"
+          } >> "$GITHUB_STEP_SUMMARY"
