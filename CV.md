@@ -25,7 +25,7 @@ Developer tooling, build quality, test stability, performance, and observability
 - Built the monorepo's local-development CLI, designed with AI agents as first-class users: guided onboarding with automatic fixes, one database per Git worktree, and a JSON mode that agents drive end to end.
 - Reduced .NET 10 build warnings from 2,220 to 784 and added a zero-warning CI gate.
 - Led the effort to make flaky Selenium UI tests reliable: deterministic waits, retries with backoff and jitter, and a flakiness benchmark.
-- Worked on production reliability: removed N+1 queries in NHibernate and EF Core with SQL-count tests in CI, fixed a memory leak in background jobs, added Application Insights alerts and Grafana dashboards, and shipped a hotfix for a release-blocking login incident.
+- Worked on production reliability: removed N+1 queries in NHibernate and EF Core with SQL-count tests in CI, fixed a memory leak in background jobs, and added Application Insights alerts and Grafana dashboards.
 - Built an AI review process for pull requests, which flags risky queries against large production tables, and introduced shared agent skills and guidelines.
 
 *Stack: C#/.NET 10, ASP.NET Core, EF Core, NHibernate, SQL Server, Redis, TypeScript, PowerShell, Selenium, Azure, Application Insights, Grafana, AI agents (Copilot, Claude Code)*
