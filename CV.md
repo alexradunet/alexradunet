@@ -4,7 +4,7 @@
 
 Senior software engineer (.NET · TypeScript)
 
-I build with AI agents, and I build the tools that run them. Ten years of range: payments, platforms, industrial systems. Most of my recent production work was designed and directed agent-first.
+I build with AI agents. Ten years of range: payments, platforms, industrial systems. Most of my recent production work was designed and directed agent-first.
 
 **Core strengths:** agentic engineering workflows · AI-assisted delivery · enterprise .NET/TypeScript platforms · developer experience · production reliability · technical leadership
 
